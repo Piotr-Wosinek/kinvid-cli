@@ -1,0 +1,1 @@
+{"name":"@kinvid/cli","version":"1.0.1","description":"Kinvid generation, studio and batch client","license":"Apache-2.0","homepage":"https://kinvid.app/cli","type":"module","bin":{"kinvid":"kinvid.mjs"},"files":["kinvid.mjs","guides","README.md","LICENSE"],"engines":{"node":">=22"},"publishConfig":{"access":"public"}}
