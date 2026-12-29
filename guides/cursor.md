@@ -11,3 +11,5 @@ Save these instructions in .cursor/rules/kinvid.mdc and include the rule in Agen
 - Show total_credits, output paths and estimates. Wait for approval. Add --yes --max-credits N only for the approved total. Confirm image rights before --consent.
 - For comparison use kinvid compare "Brief" --models muse-image-2,nano-banana-3 -o results. For a series use kinvid batch batch.json.
 - Never repeat an uncertain order. Resume with kinvid jobs and kinvid wait JOB_ID. Check output dimensions before using it.
+
+Product presentation · Product only (`--presentation product`) · With a model (`--presentation model`) · Automatic (`--presentation auto`). Select a person or let AI create one.

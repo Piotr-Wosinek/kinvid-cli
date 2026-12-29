@@ -19,3 +19,5 @@ En cas de coupure, consultez l’historique et récupérez le résultat sans ren
 
     kinvid jobs
     kinvid wait JOB_ID
+
+Présentation du produit · Produit seul (`--presentation product`) · Avec modèle (`--presentation model`) · Automatique (`--presentation auto`). Choisissez une personne ou laissez l’IA en créer une.

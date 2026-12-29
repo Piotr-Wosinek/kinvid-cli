@@ -10,14 +10,14 @@ import {setTimeout as delay} from 'node:timers/promises'
 
 const config=join(homedir(),'.kinvid','key')
 const api='https://kinvid.app'
-const help=String.raw`Kinvid CLI 1.0.1 · Node 22+
+const help=String.raw`Kinvid CLI 1.0.2 · Node 22+
   login [--stdin] | logout | balance | models list [--type image|video|audio|3d] | models show ID
   image|video|audio|3d|generate "prompt" --model ID [--resolution 2K] [--image FILE]
   compare "prompt" --models ID,ID | batch FILE.json | quote "prompt" --model ID
   jobs | status ID | wait ID | download ID [-o FILE] | library | personas | products | brands
   import URL [--scope single|set] | templates [fitting|marketing] | save NAME --job ID
   fitting --person @Lena --product ID [--who A] [--scene TEXT] [--consent]
-  marketing --brand NAME --product FILE [--template ID] [--person @NAME]
+  marketing --presentation auto|product|model --brand NAME --product FILE [--template ID] [--person @NAME]
   recreate JOB_ID | fitting --preset NAME | guide codex|claude|cursor
   --variant KEY --duration N --aspect 3:4 --voice ID --input slot=path --options JSON
   --data FILE.json (studio fields) --variants N --output PATH --key REQUEST_ID
@@ -26,7 +26,7 @@ Quotes by default. To order, add --yes --max-credits N (total for one invocation
 Uploads precede quotes. Local Studio products are saved to your private library.
 Use import for store URLs before ordering a fitting. See https://kinvid.app/cli`
 const fail=m=>{throw Error(m)}
-const string='type model models variant resolution duration aspect voice options output variants key job scope scene brand template preset data lang mode style persona'.split(' ')
+const string='type model models variant resolution duration aspect voice options output variants key job scope scene brand template preset data lang mode style persona presentation'.split(' ')
 const multi=['person','product','image','input','who']
 const bool=['stdin','help','json','no-wait','yes','quote','consent','version']
 process.on('uncaughtException',e=>{console.error(e.message);process.exitCode=1})
@@ -36,6 +36,8 @@ const {values:o,positionals:[cmd,arg,...tail]}=parseArgs({allowPositionals:true,
  ...Object.fromEntries(bool.map(k=>[k,{type:'boolean'}])),
  output:{type:'string',short:'o'},'max-credits':{type:'string'}
 }})
+if(o.presentation!==undefined && (cmd!=="marketing" || !["auto","product","model"].includes(o.presentation)))
+ fail("Use marketing --presentation auto|product|model")
 let token=process.env.KINVID_API_KEY?.trim()
 const id=x=>/^[\w-]+$/.test(x||'')?x:fail('Invalid or missing ID')
 const num=(n,min=1,max=Number.MAX_SAFE_INTEGER)=>Number.isSafeInteger(+n)&&+n>=min&&+n<=max?+n:fail('Invalid number')
@@ -130,6 +132,13 @@ async function studio(){
  const b=o.data?await jsonFile(o.data):{}
  if(!b||Array.isArray(b)||typeof b!=='object')fail('Expected Studio object')
  for(const field of ['max_total_credits','quote_only','idempotency_key','consent'])delete b[field]
+ if(!fitting && o.presentation!==undefined)b.presentation=o.presentation
+ if(!fitting && b.presentation==='product'){
+  if(b.wardrobe)fail("Product-only presentation cannot use wardrobe")
+  delete b.avatar_id
+  delete b.actor_photo
+  delete b.shoot
+ }
  const products=[]
  for(const x of o.product||[])products.push(await product(x))
  if(fitting){
@@ -139,7 +148,7 @@ async function studio(){
  }else{
   if(o.template)b.template=o.template
   if(o.style)b.style=o.style
-  if(o.person)b.avatar_id=o.person[0]
+  if(o.person&&b.presentation!=='product')b.avatar_id=o.person[0]
   if(products.length===1&&!/^(library|job):/.test(products[0]))b.product_id=products[0]
   else if(products.length)b.product_sources=products
  }
@@ -234,7 +243,7 @@ async function generate(){
  return results
 }
 async function main(){
- if(o.version)return '1.0.1'
+ if(o.version)return '1.0.2'
  if(!cmd||cmd==='help'||o.help)return help
  if(cmd==='guide'&&['codex','claude','cursor'].includes(arg))return readFile(new URL('./guides/'+arg+(['pl','es','pt','it','fr','de','ko','ja'].includes(o.lang)?'.'+o.lang:'')+'.md',import.meta.url),'utf8')
  if(cmd==='login')return login()

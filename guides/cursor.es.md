@@ -19,3 +19,5 @@ Si se pierde la conexión, revisa el historial y recupera el resultado sin repet
 
     kinvid jobs
     kinvid wait JOB_ID
+
+Presentación del producto · Solo el producto (`--presentation product`) · Con modelo (`--presentation model`) · Automática (`--presentation auto`). Elige a una persona o deja que la IA la cree.

@@ -19,3 +19,5 @@ Po przerwaniu połączenia sprawdź historię i odbierz wynik bez ponownego zlec
 
     kinvid jobs
     kinvid wait JOB_ID
+
+Prezentacja produktu · Sam produkt (`--presentation product`) · Z modelką / modelem (`--presentation model`) · Automatycznie (`--presentation auto`). Wybierz osobę lub pozwól AI stworzyć postać.

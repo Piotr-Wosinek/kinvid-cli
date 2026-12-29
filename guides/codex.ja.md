@@ -19,3 +19,5 @@ total_credits、予想時間、出力先を提示します。承認後にのみ 
 
     kinvid jobs
     kinvid wait JOB_ID
+
+商品の見せ方 · 商品のみ (`--presentation product`) · モデルあり (`--presentation model`) · 自動 (`--presentation auto`). 人物を選ぶか、AI に作成を任せます。

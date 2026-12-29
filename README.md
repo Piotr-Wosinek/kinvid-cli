@@ -1,4 +1,4 @@
-# Kinvid CLI 1.0.1
+# Kinvid CLI 1.0.2
 
 [English](#english) · [Polski](#polski) · [Español](#español) · [Português](#português) · [Deutsch](#deutsch) · [Français](#français) · [Italiano](#italiano) · [日本語](#日本語) · [한국어](#한국어)
 
@@ -13,20 +13,20 @@
 Run in any folder. No npm account required. Already installed? Start by checking the version.
 
 ~~~sh
-npm install -g https://github.com/Piotr-Wosinek/kinvid-cli/releases/download/v1.0.1/kinvid-1.0.1.tgz
+npm install -g https://github.com/Piotr-Wosinek/kinvid-cli/releases/download/v1.0.2/kinvid-1.0.2.tgz
 ~~~
 
-Check the version · `1.0.1`
+Check the version · `1.0.2`
 
 ~~~sh
 kinvid --version
 ~~~
 
-#### B · [Download ZIP from GitHub](https://github.com/Piotr-Wosinek/kinvid-cli/archive/refs/tags/v1.0.1.zip)
+#### B · [Download ZIP from GitHub](https://github.com/Piotr-Wosinek/kinvid-cli/archive/refs/tags/v1.0.2.zip)
 
 Extract the ZIP. Open a terminal in the folder containing `kinvid.mjs` and run all commands there.
 
-Check the version · `1.0.1`
+Check the version · `1.0.2`
 
 ~~~sh
 node kinvid.mjs --version
@@ -159,8 +159,12 @@ kinvid recreate FITTING_JOB_ID
 
 `--brand` adds the brand to the brief. In both Studios, reuse `library:ID` after the initial upload to avoid duplicates. Supply extra fields such as `shoot` or `wardrobe` with `--data studio.json`. List options with `kinvid --help`.
 
+Product presentation · Product only (`--presentation product`) · With a model (`--presentation model`) · Automatic (`--presentation auto`). Select a person or let AI create one.
+
 ~~~sh
 kinvid templates marketing --lang en
+kinvid marketing --product PRODUCT_ID --presentation product --lang en
+kinvid marketing --product PRODUCT_ID --presentation model --person @Lena --lang en
 kinvid marketing --brand Kinvid --product product.png --variants 10 --lang en
 kinvid marketing --template TEMPLATE_ID --product PRODUCT_ID --lang en
 kinvid guide codex --lang en
@@ -182,20 +186,20 @@ The CLI uses the Apache-2.0 license. Kinvid service usage is billed separately.
 Uruchom w dowolnym folderze. Konto npm nie jest potrzebne. Jeśli instalacja już się udała, zacznij od sprawdzenia wersji.
 
 ~~~sh
-npm install -g https://github.com/Piotr-Wosinek/kinvid-cli/releases/download/v1.0.1/kinvid-1.0.1.tgz
+npm install -g https://github.com/Piotr-Wosinek/kinvid-cli/releases/download/v1.0.2/kinvid-1.0.2.tgz
 ~~~
 
-Sprawdź wersję · `1.0.1`
+Sprawdź wersję · `1.0.2`
 
 ~~~sh
 kinvid --version
 ~~~
 
-#### B · [Pobierz ZIP z GitHuba](https://github.com/Piotr-Wosinek/kinvid-cli/archive/refs/tags/v1.0.1.zip)
+#### B · [Pobierz ZIP z GitHuba](https://github.com/Piotr-Wosinek/kinvid-cli/archive/refs/tags/v1.0.2.zip)
 
 Rozpakuj ZIP. Otwórz terminal w folderze, w którym widzisz plik `kinvid.mjs`. Wszystkie polecenia wykonuj w tym folderze.
 
-Sprawdź wersję · `1.0.1`
+Sprawdź wersję · `1.0.2`
 
 ~~~sh
 node kinvid.mjs --version
@@ -328,8 +332,12 @@ kinvid recreate FITTING_JOB_ID
 
 `--brand` dodaje markę do opisu kampanii. W obu Studiach po pierwszym przesłaniu używaj `library:ID`, aby uniknąć kopii. Dodatkowe pola, np. `shoot` i `wardrobe`, przekaż przez `--data studio.json`. Listę opcji wyświetlisz przez `kinvid --help`.
 
+Prezentacja produktu · Sam produkt (`--presentation product`) · Z modelką / modelem (`--presentation model`) · Automatycznie (`--presentation auto`). Wybierz osobę lub pozwól AI stworzyć postać.
+
 ~~~sh
 kinvid templates marketing --lang pl
+kinvid marketing --product PRODUCT_ID --presentation product --lang pl
+kinvid marketing --product PRODUCT_ID --presentation model --person @Lena --lang pl
 kinvid marketing --brand Kinvid --product product.png --variants 10 --lang pl
 kinvid marketing --template TEMPLATE_ID --product PRODUCT_ID --lang pl
 kinvid guide codex --lang pl
@@ -351,20 +359,20 @@ CLI jest dostępny na licencji Apache-2.0. Korzystanie z usług Kinvid jest rozl
 Ejecuta el comando en cualquier carpeta. No necesitas cuenta de npm. Si ya lo instalaste, empieza por comprobar la versión.
 
 ~~~sh
-npm install -g https://github.com/Piotr-Wosinek/kinvid-cli/releases/download/v1.0.1/kinvid-1.0.1.tgz
+npm install -g https://github.com/Piotr-Wosinek/kinvid-cli/releases/download/v1.0.2/kinvid-1.0.2.tgz
 ~~~
 
-Comprueba la versión · `1.0.1`
+Comprueba la versión · `1.0.2`
 
 ~~~sh
 kinvid --version
 ~~~
 
-#### B · [Descargar ZIP de GitHub](https://github.com/Piotr-Wosinek/kinvid-cli/archive/refs/tags/v1.0.1.zip)
+#### B · [Descargar ZIP de GitHub](https://github.com/Piotr-Wosinek/kinvid-cli/archive/refs/tags/v1.0.2.zip)
 
 Descomprime el ZIP. Abre la terminal en la carpeta que contiene `kinvid.mjs` y ejecuta allí todos los comandos.
 
-Comprueba la versión · `1.0.1`
+Comprueba la versión · `1.0.2`
 
 ~~~sh
 node kinvid.mjs --version
@@ -497,8 +505,12 @@ kinvid recreate FITTING_JOB_ID
 
 `--brand` añade la marca al encargo. En ambos estudios, reutiliza `library:ID` después de la primera subida para evitar duplicados. Añade campos como `shoot` o `wardrobe` con `--data studio.json`. Consulta las opciones con `kinvid --help`.
 
+Presentación del producto · Solo el producto (`--presentation product`) · Con modelo (`--presentation model`) · Automática (`--presentation auto`). Elige a una persona o deja que la IA la cree.
+
 ~~~sh
 kinvid templates marketing --lang es
+kinvid marketing --product PRODUCT_ID --presentation product --lang es
+kinvid marketing --product PRODUCT_ID --presentation model --person @Lena --lang es
 kinvid marketing --brand Kinvid --product product.png --variants 10 --lang es
 kinvid marketing --template TEMPLATE_ID --product PRODUCT_ID --lang es
 kinvid guide codex --lang es
@@ -520,20 +532,20 @@ La CLI tiene licencia Apache-2.0. El uso de los servicios de Kinvid se factura p
 Execute em qualquer pasta. Não é preciso ter uma conta npm. Se já instalou, comece pela versão.
 
 ~~~sh
-npm install -g https://github.com/Piotr-Wosinek/kinvid-cli/releases/download/v1.0.1/kinvid-1.0.1.tgz
+npm install -g https://github.com/Piotr-Wosinek/kinvid-cli/releases/download/v1.0.2/kinvid-1.0.2.tgz
 ~~~
 
-Confira a versão · `1.0.1`
+Confira a versão · `1.0.2`
 
 ~~~sh
 kinvid --version
 ~~~
 
-#### B · [Baixar ZIP do GitHub](https://github.com/Piotr-Wosinek/kinvid-cli/archive/refs/tags/v1.0.1.zip)
+#### B · [Baixar ZIP do GitHub](https://github.com/Piotr-Wosinek/kinvid-cli/archive/refs/tags/v1.0.2.zip)
 
 Extraia o ZIP. Abra o terminal na pasta que contém `kinvid.mjs` e execute todos os comandos nela.
 
-Confira a versão · `1.0.1`
+Confira a versão · `1.0.2`
 
 ~~~sh
 node kinvid.mjs --version
@@ -666,8 +678,12 @@ kinvid recreate FITTING_JOB_ID
 
 `--brand` inclui a marca no briefing. Nos dois estúdios, reutilize `library:ID` após o primeiro envio para evitar cópias. Passe campos como `shoot` ou `wardrobe` com `--data studio.json`. Consulte as opções com `kinvid --help`.
 
+Apresentação do produto · Só o produto (`--presentation product`) · Com modelo (`--presentation model`) · Automática (`--presentation auto`). Escolha uma pessoa ou deixe a IA criar uma.
+
 ~~~sh
 kinvid templates marketing --lang pt
+kinvid marketing --product PRODUCT_ID --presentation product --lang pt
+kinvid marketing --product PRODUCT_ID --presentation model --person @Lena --lang pt
 kinvid marketing --brand Kinvid --product product.png --variants 10 --lang pt
 kinvid marketing --template TEMPLATE_ID --product PRODUCT_ID --lang pt
 kinvid guide codex --lang pt
@@ -689,20 +705,20 @@ A CLI usa a licença Apache-2.0. O uso dos serviços Kinvid é cobrado à parte.
 In jedem Ordner ausführbar. Du brauchst kein npm-Konto. Schon installiert? Prüfe zuerst die Version.
 
 ~~~sh
-npm install -g https://github.com/Piotr-Wosinek/kinvid-cli/releases/download/v1.0.1/kinvid-1.0.1.tgz
+npm install -g https://github.com/Piotr-Wosinek/kinvid-cli/releases/download/v1.0.2/kinvid-1.0.2.tgz
 ~~~
 
-Version prüfen · `1.0.1`
+Version prüfen · `1.0.2`
 
 ~~~sh
 kinvid --version
 ~~~
 
-#### B · [ZIP von GitHub herunterladen](https://github.com/Piotr-Wosinek/kinvid-cli/archive/refs/tags/v1.0.1.zip)
+#### B · [ZIP von GitHub herunterladen](https://github.com/Piotr-Wosinek/kinvid-cli/archive/refs/tags/v1.0.2.zip)
 
 Entpacke die ZIP-Datei. Öffne das Terminal im Ordner mit `kinvid.mjs` und führe dort alle Befehle aus.
 
-Version prüfen · `1.0.1`
+Version prüfen · `1.0.2`
 
 ~~~sh
 node kinvid.mjs --version
@@ -835,8 +851,12 @@ kinvid recreate FITTING_JOB_ID
 
 `--brand` ergänzt das Briefing um die Marke. Verwende nach dem ersten Upload in beiden Studios `library:ID` zur Vermeidung von Kopien. Übergib Felder wie `shoot` oder `wardrobe` mit `--data studio.json`. Alle Optionen zeigt `kinvid --help`.
 
+Produktpräsentation · Nur Produkt (`--presentation product`) · Mit Model (`--presentation model`) · Automatisch (`--presentation auto`). Wähle eine Person oder lass die KI eine erstellen.
+
 ~~~sh
 kinvid templates marketing --lang de
+kinvid marketing --product PRODUCT_ID --presentation product --lang de
+kinvid marketing --product PRODUCT_ID --presentation model --person @Lena --lang de
 kinvid marketing --brand Kinvid --product product.png --variants 10 --lang de
 kinvid marketing --template TEMPLATE_ID --product PRODUCT_ID --lang de
 kinvid guide codex --lang de
@@ -858,20 +878,20 @@ Die CLI steht unter der Lizenz Apache-2.0. Kinvid-Dienste werden gesondert abger
 Exécutez la commande dans le dossier de votre choix. Aucun compte npm requis. Si la CLI est déjà installée, vérifiez directement la version.
 
 ~~~sh
-npm install -g https://github.com/Piotr-Wosinek/kinvid-cli/releases/download/v1.0.1/kinvid-1.0.1.tgz
+npm install -g https://github.com/Piotr-Wosinek/kinvid-cli/releases/download/v1.0.2/kinvid-1.0.2.tgz
 ~~~
 
-Vérifier la version · `1.0.1`
+Vérifier la version · `1.0.2`
 
 ~~~sh
 kinvid --version
 ~~~
 
-#### B · [Télécharger le ZIP depuis GitHub](https://github.com/Piotr-Wosinek/kinvid-cli/archive/refs/tags/v1.0.1.zip)
+#### B · [Télécharger le ZIP depuis GitHub](https://github.com/Piotr-Wosinek/kinvid-cli/archive/refs/tags/v1.0.2.zip)
 
 Décompressez le ZIP. Ouvrez le terminal dans le dossier contenant `kinvid.mjs` et exécutez toutes les commandes dans ce dossier.
 
-Vérifier la version · `1.0.1`
+Vérifier la version · `1.0.2`
 
 ~~~sh
 node kinvid.mjs --version
@@ -1004,8 +1024,12 @@ kinvid recreate FITTING_JOB_ID
 
 `--brand` ajoute la marque au brief. Dans les deux studios, réutilisez `library:ID` après le premier envoi pour éviter les doublons. Passez des champs comme `shoot` ou `wardrobe` avec `--data studio.json`. Affichez les options avec `kinvid --help`.
 
+Présentation du produit · Produit seul (`--presentation product`) · Avec modèle (`--presentation model`) · Automatique (`--presentation auto`). Choisissez une personne ou laissez l’IA en créer une.
+
 ~~~sh
 kinvid templates marketing --lang fr
+kinvid marketing --product PRODUCT_ID --presentation product --lang fr
+kinvid marketing --product PRODUCT_ID --presentation model --person @Lena --lang fr
 kinvid marketing --brand Kinvid --product product.png --variants 10 --lang fr
 kinvid marketing --template TEMPLATE_ID --product PRODUCT_ID --lang fr
 kinvid guide codex --lang fr
@@ -1027,20 +1051,20 @@ La CLI est sous licence Apache-2.0. Les services Kinvid sont facturés séparém
 Esegui il comando in qualsiasi cartella. Non serve un account npm. Se hai già installato la CLI, controlla direttamente la versione.
 
 ~~~sh
-npm install -g https://github.com/Piotr-Wosinek/kinvid-cli/releases/download/v1.0.1/kinvid-1.0.1.tgz
+npm install -g https://github.com/Piotr-Wosinek/kinvid-cli/releases/download/v1.0.2/kinvid-1.0.2.tgz
 ~~~
 
-Controlla la versione · `1.0.1`
+Controlla la versione · `1.0.2`
 
 ~~~sh
 kinvid --version
 ~~~
 
-#### B · [Scarica lo ZIP da GitHub](https://github.com/Piotr-Wosinek/kinvid-cli/archive/refs/tags/v1.0.1.zip)
+#### B · [Scarica lo ZIP da GitHub](https://github.com/Piotr-Wosinek/kinvid-cli/archive/refs/tags/v1.0.2.zip)
 
 Estrai lo ZIP. Apri il terminale nella cartella che contiene `kinvid.mjs` ed esegui lì tutti i comandi.
 
-Controlla la versione · `1.0.1`
+Controlla la versione · `1.0.2`
 
 ~~~sh
 node kinvid.mjs --version
@@ -1173,8 +1197,12 @@ kinvid recreate FITTING_JOB_ID
 
 `--brand` aggiunge il marchio al brief. In entrambi gli studi riutilizza `library:ID` dopo il primo caricamento per evitare duplicati. Passa campi come `shoot` o `wardrobe` con `--data studio.json`. Vedi le opzioni con `kinvid --help`.
 
+Presentazione del prodotto · Solo prodotto (`--presentation product`) · Con modello o modella (`--presentation model`) · Automatica (`--presentation auto`). Scegli una persona o lascia che la crei l’IA.
+
 ~~~sh
 kinvid templates marketing --lang it
+kinvid marketing --product PRODUCT_ID --presentation product --lang it
+kinvid marketing --product PRODUCT_ID --presentation model --person @Lena --lang it
 kinvid marketing --brand Kinvid --product product.png --variants 10 --lang it
 kinvid marketing --template TEMPLATE_ID --product PRODUCT_ID --lang it
 kinvid guide codex --lang it
@@ -1196,20 +1224,20 @@ La CLI è distribuita con licenza Apache-2.0. I servizi Kinvid vengono fatturati
 どのフォルダーでも実行できます。npm アカウントは不要です。インストール済みの場合はバージョン確認から始めてください。
 
 ~~~sh
-npm install -g https://github.com/Piotr-Wosinek/kinvid-cli/releases/download/v1.0.1/kinvid-1.0.1.tgz
+npm install -g https://github.com/Piotr-Wosinek/kinvid-cli/releases/download/v1.0.2/kinvid-1.0.2.tgz
 ~~~
 
-バージョンを確認 · `1.0.1`
+バージョンを確認 · `1.0.2`
 
 ~~~sh
 kinvid --version
 ~~~
 
-#### B · [GitHub から ZIP をダウンロード](https://github.com/Piotr-Wosinek/kinvid-cli/archive/refs/tags/v1.0.1.zip)
+#### B · [GitHub から ZIP をダウンロード](https://github.com/Piotr-Wosinek/kinvid-cli/archive/refs/tags/v1.0.2.zip)
 
 ZIP を展開し、`kinvid.mjs` があるフォルダーでターミナルを開きます。すべてのコマンドをそこで実行してください。
 
-バージョンを確認 · `1.0.1`
+バージョンを確認 · `1.0.2`
 
 ~~~sh
 node kinvid.mjs --version
@@ -1342,8 +1370,12 @@ kinvid recreate FITTING_JOB_ID
 
 `--brand` でブランド名を制作指示に追加します。両スタジオで初回アップロード後に `library:ID` を再利用すると重複を防げます。`shoot` や `wardrobe` などの追加項目は `--data studio.json` で渡します。`kinvid --help` でオプションを確認できます。
 
+商品の見せ方 · 商品のみ (`--presentation product`) · モデルあり (`--presentation model`) · 自動 (`--presentation auto`). 人物を選ぶか、AI に作成を任せます。
+
 ~~~sh
 kinvid templates marketing --lang ja
+kinvid marketing --product PRODUCT_ID --presentation product --lang ja
+kinvid marketing --product PRODUCT_ID --presentation model --person @Lena --lang ja
 kinvid marketing --brand Kinvid --product product.png --variants 10 --lang ja
 kinvid marketing --template TEMPLATE_ID --product PRODUCT_ID --lang ja
 kinvid guide codex --lang ja
@@ -1365,20 +1397,20 @@ CLI のライセンスは Apache-2.0 です。Kinvid のサービス利用料は
 어느 폴더에서나 실행할 수 있습니다. npm 계정은 필요 없습니다. 이미 설치했다면 버전 확인부터 시작하세요.
 
 ~~~sh
-npm install -g https://github.com/Piotr-Wosinek/kinvid-cli/releases/download/v1.0.1/kinvid-1.0.1.tgz
+npm install -g https://github.com/Piotr-Wosinek/kinvid-cli/releases/download/v1.0.2/kinvid-1.0.2.tgz
 ~~~
 
-버전 확인 · `1.0.1`
+버전 확인 · `1.0.2`
 
 ~~~sh
 kinvid --version
 ~~~
 
-#### B · [GitHub에서 ZIP 다운로드](https://github.com/Piotr-Wosinek/kinvid-cli/archive/refs/tags/v1.0.1.zip)
+#### B · [GitHub에서 ZIP 다운로드](https://github.com/Piotr-Wosinek/kinvid-cli/archive/refs/tags/v1.0.2.zip)
 
 ZIP 압축을 풀고 `kinvid.mjs` 파일이 있는 폴더에서 터미널을 여세요. 모든 명령은 이 폴더에서 실행하세요.
 
-버전 확인 · `1.0.1`
+버전 확인 · `1.0.2`
 
 ~~~sh
 node kinvid.mjs --version
@@ -1511,8 +1543,12 @@ kinvid recreate FITTING_JOB_ID
 
 `--brand` 로 브랜드 이름을 제작 지시에 추가합니다. 두 스튜디오 모두 처음 업로드한 뒤 `library:ID` 를 재사용하면 중복을 방지할 수 있습니다. `shoot`, `wardrobe` 같은 추가 필드는 `--data studio.json` 로 전달하세요. `kinvid --help` 로 옵션을 확인하세요.
 
+제품 연출 · 제품만 (`--presentation product`) · 모델과 함께 (`--presentation model`) · 자동 (`--presentation auto`). 인물을 선택하거나 AI가 생성하도록 하세요.
+
 ~~~sh
 kinvid templates marketing --lang ko
+kinvid marketing --product PRODUCT_ID --presentation product --lang ko
+kinvid marketing --product PRODUCT_ID --presentation model --person @Lena --lang ko
 kinvid marketing --brand Kinvid --product product.png --variants 10 --lang ko
 kinvid marketing --template TEMPLATE_ID --product PRODUCT_ID --lang ko
 kinvid guide codex --lang ko

@@ -19,3 +19,5 @@ Bei einem Abbruch den Verlauf prüfen und das Ergebnis ohne erneuten Auftrag abr
 
     kinvid jobs
     kinvid wait JOB_ID
+
+Produktpräsentation · Nur Produkt (`--presentation product`) · Mit Model (`--presentation model`) · Automatisch (`--presentation auto`). Wähle eine Person oder lass die KI eine erstellen.

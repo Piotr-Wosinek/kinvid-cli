@@ -19,3 +19,5 @@ total_credits, 예상 시간과 저장 경로를 안내하세요. 승인 후에�
 
     kinvid jobs
     kinvid wait JOB_ID
+
+제품 연출 · 제품만 (`--presentation product`) · 모델과 함께 (`--presentation model`) · 자동 (`--presentation auto`). 인물을 선택하거나 AI가 생성하도록 하세요.
